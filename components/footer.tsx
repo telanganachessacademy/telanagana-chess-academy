@@ -34,22 +34,22 @@ export function Footer() {
   ];
 
   const networkLinks = [
-  { name: "Telangana Chess Academy", href: "https://www.telanganachess.com" },
-  { name: "Telangana Chess Institute", href: "https://www.telanganachess.com" },
+  { name: "Telangana Chess Academy", href: "https://www.telanganachessacademy.com" },
+  { name: "Telangana Chess Institute", href: "https://www.telanganachessinstitute.com" },
   { name: "Telangana Chess School", href: "https://www.telanganachess.com" },
-  { name: "Telangana Chess School", href: "https://www.telanganachessachool.com" },
-  { name: "Telangana Chess Foundation", href: "https://www.telanganachess.com" },
-  { name: "Telangana Sports Academy", href: "https://www.telanganachess.com" },
-  { name: "Telangana Chess Centre", href: "https://www.telanganachess.com" },
+  { name: "Telangana Chess School", href: "https://www.telanganachessschool.com" },
+  { name: "Telangana Chess Foundation", href: "https://www.telanganachessfoundation.com" },
+  { name: "Telangana Sports Academy", href: "https://www.telanganasportsacademy.com" },
+  { name: "Telangana Chess Centre", href: "https://www.telanganachesscentre.com" },
 
-  { name: "Bharat Chess Academy", href: "https://www.bharatchess.com" },
+  { name: "Bharat Chess Academy", href: "https://www.bharatchessacademy.com" },
   { name: "Bharat Chess School", href: "https://www.bharatchess.com" },
   { name: "Bharat Chess School", href: "https://www.bharatchessschool.com" },
   { name: "Bharat Chess Institute", href: "https://www.bharatchessinstitute.com" },
-  { name: "Bharat Sports Academy", href: "https://www.bharatchess.com" },
+  { name: "Bharat Sports Academy", href: "https://www.bharatsportsacademy.com" },
 
   { name: "Hyderabad Chess Institute", href: "https://www.hyderabadchessinstitute.com" },
-  { name: "Hyderabad Chess Club", href: "https://www.chess.com/clubs/about/hyderabad-chess-club" },
+  { name: "Hyderabad Chess Club", href: "https://www.hyderabadchessclub.com" },
 ];
 
   return (
