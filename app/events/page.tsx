@@ -27,9 +27,9 @@ export default function EventsPage() {
     },
     {
       id: 2,
-      title: "36th All India TCI 8,10,12 & 16 Chess TRN on 25/10/2026",
+      title: "36th All India TCF 8,10,12 & 16 Chess TRN on 25/10/2026",
       category: "tournament",
-      image: "/TCI 11th October 2026.png",
+      image: "/TCF Under 8,10,12 &16.png",
       registerUrl: "https://rzp.io/rzp/BzWp6KV",
     },
     {
