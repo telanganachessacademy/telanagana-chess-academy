@@ -20,9 +20,9 @@ export default function EventsPage() {
   const events = [
     {
       id: 1,
-      title: "35th TCF Under 8,12 & 16 Chess Event on 27th September 202",
+      title: "35th TCI OPen Chess Event on 11/10/2026",
       category: "tournament",
-      image: "/27thSep2026 Final Brochure.png",
+      image: "/11th Oct 2026 Open.png",
       registerUrl: "https://rzp.io/rzp/BzWp6KV",
     },
     {
