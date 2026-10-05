@@ -23,7 +23,7 @@ export default function EventsPage() {
       title: "35th TCI OPen Chess Event on 11/10/2026",
       category: "tournament",
       image: "/11th oct 2026 TCI Open Tournament.png",
-      registerUrl: "https://rzp.io/rzp/BzWp6KV",
+      registerUrl: "https://rzp.io/rzp/6gDuzmS",
     },
     {
       id: 2,
