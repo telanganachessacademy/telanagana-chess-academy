@@ -20,17 +20,17 @@ export default function EventsPage() {
   const events = [
     {
       id: 1,
-      title: "36th All India TCF 8,10,12 & 16 Chess TRN on 25/10/2026",
+      title: "10th Mount Banyan 8,10,12 & 16 Chess TRN on 15/11/2026",
       category: "tournament",
-      image: "/TCF Under 8,10,12 &16.png",
-      registerUrl: "https://rzp.io/rzp/BzWp6KV",
+      image: "/15th nov 2026 mount banyan.png",
+      registerUrl: "https://rzp.io/rzp/vhCN9Nl",
     },
     {
       id: 2,
-      title: "36th All India TCF 8,10,12 & 16 Chess TRN on 25/10/2026",
+      title: "37th TCA 8,10,12 & 16 Chess TRN on 22/11/2026",
       category: "tournament",
       image: "/TCF Under 8,10,12 &16.png",
-      registerUrl: "https://rzp.io/rzp/BzWp6KV",
+      registerUrl: "https://rzp.io/rzp/FPjgi8p",
     },
     {
       id: 3,
