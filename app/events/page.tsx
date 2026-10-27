@@ -20,7 +20,7 @@ export default function EventsPage() {
   const events = [
     {
       id: 1,
-      title: "10th Mount Banyan 8,10,12 & 16 Chess TRN on 15/11/2026",
+      title: "10th Mount Banyan School 8,10,12 & 16 Chess TRN on 15/11/2026",
       category: "tournament",
       image: "/15th nov 2026 mount banyan.png",
       registerUrl: "https://rzp.io/rzp/vhCN9Nl",
