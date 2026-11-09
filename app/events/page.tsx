@@ -34,9 +34,9 @@ export default function EventsPage() {
     },
     {
       id: 3,
-      title: "33rd All India TCA 8,10 ,12 & 15 Chess TRN on 30/08/2026",
+      title: "38th All India TCS 8,10 ,12 & 15 Chess TRN on 06/12/2026",
       category: "tournament",
-      image: "/30th August 2026.png",
+      image: "/6th December 2026.png",
       registerUrl: "https://rzp.io/rzp/UhKn8BqG",
     },
     {
