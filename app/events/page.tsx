@@ -27,7 +27,7 @@ export default function EventsPage() {
     },
     {
       id: 2,
-      title: "37th TCS 8,10,12 & 16 Chess TRN on 22/11/2026",
+      title: "37th TCA 8,10,12 & 16 Chess TRN on 22/11/2026",
       category: "tournament",
       image: "/22nd November 2026.png",
       registerUrl: "https://rzp.io/rzp/FPjgi8p",
