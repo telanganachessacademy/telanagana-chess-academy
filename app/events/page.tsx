@@ -22,7 +22,7 @@ export default function EventsPage() {
       id: 1,
       title: "10th Mount Banyan School 8,10,12 & 16 Chess TRN on 15/11/2026",
       category: "tournament",
-      image: "/15th nov 2026 mount banyan.png",
+      image: "/TCS Mount Banyan Modified Brochure.png",
       registerUrl: "https://rzp.io/rzp/vhCN9Nl",
     },
     {
