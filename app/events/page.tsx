@@ -30,7 +30,7 @@ export default function EventsPage() {
       title: "38th All India TCS 8,10 ,12 & 15 Chess TRN on 06/12/2026",
       category: "tournament",
       image: "/TCS 29TH NOV 2026.png",
-      registerUrl: "https://rzp.io/rzp/UhKn8BqG",
+      registerUrl: "https://rzp.io/rzp/dM1BF6R",
     },
     {
       id: 3,
