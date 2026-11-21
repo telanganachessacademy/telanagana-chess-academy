@@ -37,7 +37,7 @@ export default function EventsPage() {
       title: "39th All India TCI Open Chess TRN on 06/12/2026",
       category: "tournament",
       image: "/TCI 6thDec2026 Open.png",
-      registerUrl: "https://rzp.io/rzp/UhKn8BqG123",
+      registerUrl: "https://rzp.io/rzp/UhKn8BqG",
     },
     {
       id: 4,
