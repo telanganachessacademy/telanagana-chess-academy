@@ -20,16 +20,16 @@ export default function EventsPage() {
   const events = [
     {
       id: 1,
-      title: "10th Mount Banyan School 8,10,12 & 16 Chess TRN on 15/11/2026",
+      title: "37th TCA 8,10,12 & 16 Chess TRN on 22/11/2026",
       category: "tournament",
-      image: "/TCS Mount Banyan Modified Brochure.png",
-      registerUrl: "https://rzp.io/rzp/vhCN9Nl",
+      image: "/22ndNov2026 Modified Final Brochure.png",
+      registerUrl: "https://rzp.io/rzp/FPjgi8p",
     },
     {
       id: 2,
       title: "37th TCA 8,10,12 & 16 Chess TRN on 22/11/2026",
       category: "tournament",
-      image: "/22nd November 2026.png",
+      image: "/22ndNov2026 Modified Final Brochure.png",
       registerUrl: "https://rzp.io/rzp/FPjgi8p",
     },
     {
