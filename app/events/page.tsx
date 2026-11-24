@@ -20,10 +20,10 @@ export default function EventsPage() {
   const events = [
     {
       id: 1,
-      title: "37th TCA 8,10,12 & 16 Chess TRN on 22/11/2026",
+      title: "39th All India TCI Open Chess TRN on 06/12/2026",
       category: "tournament",
-      image: "/22ndNov2026 Modified Final Brochure.png",
-      registerUrl: "https://rzp.io/rzp/FPjgi8p",
+      image: "/TCI 6thDec2026 Open.png",
+      registerUrl: "https://rzp.io/rzp/UhKn8BqG",
     },
     {
       id: 2,
