@@ -22,7 +22,7 @@ export default function EventsPage() {
       id: 1,
       title: "38th All India TCI Open Chess TRN on 06/12/2026",
       category: "tournament",
-      image: "/TCI 6thDec2026 Open.png",
+      image: "/06Dec2026 TCI Open.png",
       registerUrl: "https://rzp.io/rzp/UhKn8BqG",
     },
     {
@@ -36,7 +36,7 @@ export default function EventsPage() {
       id: 3,
       title: "38th All India TCI Open Chess TRN on 06/12/2026",
       category: "tournament",
-      image: "/TCI 6thDec2026 Open.png",
+      image: "/06Dec2026 TCI Open.png",
       registerUrl: "https://rzp.io/rzp/UhKn8BqG",
     },
     {
