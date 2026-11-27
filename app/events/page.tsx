@@ -36,7 +36,7 @@ export default function EventsPage() {
       id: 3,
       title: "40th All India TCF Open Chess TRN on 27/12/2026",
       category: "tournament",
-      image: "/06Dec2026 TCI Open.png",
+      image: "/27Dec2026 TCF Children's.png",
       registerUrl: "https://rzp.io/rzp/okgohT6a",
     },
     {
