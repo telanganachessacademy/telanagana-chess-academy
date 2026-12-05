@@ -28,7 +28,7 @@ export function Header() {
     { name: "HOME", href: "/" },
     {
       name: "CLASSROOM",
-      href: "https://tcsonline.telanganachessschool.com",
+      href: "https://https://tcaonline.telanganachessacademy.com",
       isExternal: true,
     },
     {
