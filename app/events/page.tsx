@@ -20,24 +20,24 @@ export default function EventsPage() {
   const events = [
     {
       id: 1,
-      title: "38th All India TCI Open Chess TRN on 06/12/2026",
-      category: "tournament",
-      image: "/06Dec2026 TCI Open.png",
-      registerUrl: "https://rzp.io/rzp/UhKn8BqG",
-    },
-    {
-      id: 2,
       title: "39th All India TCS 8,10 ,12 & 15 Chess TRN on 13/12/2026",
       category: "tournament",
-      image: "/TCS 13thDec2026.png",
+      image: "/06Dec2026 TCI Open.png",
       registerUrl: "https://rzp.io/rzp/dM1BF6R",
     },
     {
-      id: 3,
+      id: 2,
       title: "40th All India TCF Open Chess TRN on 27/12/2026",
       category: "tournament",
       image: "/27Dec2026 TCF Children's.png",
       registerUrl: "https://rzp.io/rzp/okgohT6a",
+    },
+    {
+      id: 3,
+      title: "38th All India TCI Open Chess TRN on 06/12/2026",
+      category: "tournament",
+      image: "/06Dec2026 TCI Open.png",
+      registerUrl: "https://rzp.io/rzp/UhKn8BqG",
     },
     {
       id: 4,
